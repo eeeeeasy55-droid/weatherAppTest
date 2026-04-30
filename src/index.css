@@ -1,0 +1,13 @@
+* {  box-sizing:border-box;  margin:0;  padding:0;    }
+
+body{
+
+  font-family: 'Noto Sans KR', sans-serif;  background:#f8f9fc;  color:#1e2235;  line-height:1.7;
+
+}
+
+h1{  font-size:26px;  font-weight:700;  margin-bottom:8px;  color:#1e2235;  }
+
+h2{  font-size:22px;  font-weight:600;  margin-bottom:12px;  color:#3b6fd4;  }
+
+p{   font-size:16px;  color:#374151;  margin-bottom:8px;   }
